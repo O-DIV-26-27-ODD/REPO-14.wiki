@@ -1,7 +1,7 @@
 | NAME | SRN | ROLL NO | EMAIL ID | CONTACT INFORMATION |
 |Yashasvi Kathari | 01FE26BEC013| 1509 |01fe26bec013@kletech.ac.in | 63645 73851 |
 | HARSHIT BANKAPUR|  01FE26BEC014 |  1510| 01fe26bec014@kletech.ac.in |  87627 54663 |
-| Rohit Chegaraddi | 01FE26BEC026  |1520 | 01fe26bec183@kletech.ac.in | 93804 68367 |
+| ROHIT CHEGARADDI | 01FE26BEC026  |1520 | 01fe26bec183@kletech.ac.in | 93804 68367 |
 |SUMIT KULKARNI |01FE26BEC082|  1569 |01fe26bec082@kletech.ac.in |73495 59887 |
 | Prerana S Gudagudi  | 01FE26BEC083 | 1570 | 01fe26bec083@kletech.ac.in|  94800 22657 |
 
